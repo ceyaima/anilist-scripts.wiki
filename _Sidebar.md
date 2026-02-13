@@ -1,4 +1,4 @@
-# anilist-scripts
+# [anilist-scripts](https://github.com/ceyaima/anilist-scripts/wiki)
 ## convenience
 * [date-retrieve](https://github.com/ceyaima/anilist-scripts/wiki/date-retrieve)
 * [community-list](https://github.com/ceyaima/anilist-scripts/wiki/community-list)
