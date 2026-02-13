@@ -1,9 +1,9 @@
 # anilist-scripts
 ## convenience
-* [date-retrieve](date-retrieve.md)
-* [community-list](community-list.md)
-* [forum-search](forum-search.md)
+* [date-retrieve](https://github.com/ceyaima/anilist-scripts/wiki/date-retrieve)
+* [community-list](https://github.com/ceyaima/anilist-scripts/wiki/community-list)
+* [forum-search](https://github.com/ceyaima/anilist-scripts/wiki/forum-search)
 
 ## puzzle
-* [chess](chess.md)
-* [minesweeper](minesweeper.md)
+* [chess](https://github.com/ceyaima/anilist-scripts/wiki/chess)
+* [minesweeper](https://github.com/ceyaima/anilist-scripts/wiki/minesweeper)
