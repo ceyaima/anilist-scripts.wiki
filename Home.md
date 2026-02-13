@@ -1,3 +1,4 @@
+# anilist-scripts
 descriptions and detailed usage of each of the scripts in this repository
 
 ### scripts available:
